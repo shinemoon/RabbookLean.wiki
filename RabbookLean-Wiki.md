@@ -22,9 +22,9 @@ Rabbook当然是一个我多年前花了很多精力半娱乐半练手而写的�
 
 
 
-# 脚本配置
+# 脚本配置例子
 
-
+[修改替换文中某些字符](https://github.com/shinemoon/RabbookLean/wiki/%E6%9B%BF%E6%8D%A2%E6%96%87%E4%B8%AD%E6%9F%90%E4%BA%9B%E5%85%B3%E9%94%AE%E5%AD%97)
 
 
 
