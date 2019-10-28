@@ -19,7 +19,7 @@ Rabbook当然是一个我多年前花了很多精力半娱乐半练手而写的�
 试着把一些配置和教程的内容也放在wiki的部分吧。
 
 # 皮肤配置
-
+[暗色主题示例](https://github.com/shinemoon/RabbookLean/wiki/%E6%9A%97%E8%89%B2%E4%B8%BB%E9%A2%98%E4%BE%8B%E5%AD%90)
 
 
 # 脚本配置例子
